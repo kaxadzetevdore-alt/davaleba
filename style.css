@@ -1,0 +1,249 @@
+body{
+    background-color: rgb(255, 255, 255);
+    font-size: 20px;
+}
+.button{
+    margin: 5px;
+    border-radius: 5px;
+    width: 200px;
+    height: 40px;
+    padding: 8px 15px;
+    font-size: 17px;
+    font-weight: bold;
+}
+.check.icon {
+  color: #000;
+  position: absolute;
+  margin-left: 3px;
+  margin-top: 4px;
+  width: 14px;
+  height: 8px;
+  border-bottom: solid 1px currentColor;
+  border-left: solid 1px currentColor;
+  -webkit-transform: rotate(-45deg);
+          transform: rotate(-45deg);
+          color: white;
+}
+.clock-h3m30.icon {
+  color: #000;
+  position: absolute;
+  margin-left: 2px;
+  margin-top: 2px;
+  width: 15px;
+  height: 15px;
+  border: solid 1px currentColor;
+  border-radius: 8px;
+  border-color: white;
+}
+
+.clock-h3m30.icon:before {
+  content: '';
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: 5px;
+  height: 1px;
+  background-color: currentColor;
+  -webkit-transform-origin: 0% 0%;
+          transform-origin: 0% 0%;
+          color: white;
+          border-color: white;
+}
+
+.clock-h3m30.icon:after {
+  content: '';
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: 1px;
+  height: 6px;
+  background-color: currentColor;
+  -webkit-transform-origin: 0% 0%;
+          transform-origin: 0% 0%;
+          color: white;
+}
+.close.icon {
+  color: #000;
+  position: absolute;
+  margin-top: 0;
+  margin-left: 0;
+  width: 21px;
+  height: 21px;
+}
+
+.close.icon:before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  width: 21px;
+  height: 1px;
+  background-color: currentColor;
+  -webkit-transform: rotate(-45deg);
+          transform: rotate(-45deg);
+          color: white;
+}
+
+.close.icon:after {
+  content: '';
+  position: absolute;
+  top: 10px;
+  width: 21px;
+  height: 1px;
+  background-color: currentColor;
+  -webkit-transform: rotate(45deg);
+          transform: rotate(45deg);
+          color: white;
+}
+.arrow-left.icon {
+  color: #000;
+  position: absolute;
+  margin-left: 3px;
+  margin-top: 10px;
+  width: 16px;
+  height: 1px;
+  background-color: currentColor;
+  color: white;
+}
+
+.arrow-left.icon:before {
+  content: '';
+  position: absolute;
+  left: 1px;
+  top: -5px;
+  width: 10px;
+  height: 10px;
+  border-top: solid 1px currentColor;
+  border-right: solid 1px currentColor;
+  -webkit-transform: rotate(-135deg);
+          transform: rotate(-135deg);
+          color: white;
+
+}
+
+
+
+/*---------------------------------------------------------------------------------------*/
+
+
+
+
+.bla{
+    width: 200px;
+    height: 40px;
+    border-radius: 40px;
+}
+/*------------------------SOLID---------------------*/
+#blue{
+    background-color: rgb(63, 63, 255);
+    color: white;
+    border: none;  
+}
+#red{
+    background-color: rgb(255, 0, 0);
+    color: white;
+    border: none;   
+}
+#green{
+    background-color: rgb(3, 170, 0);
+    color: white;
+    border: none;    
+}
+#yellow{
+    background-color: gold;
+    color: white;
+    border: none;
+}
+/*-----------------------------------------------------*/
+/*------------------------GHOST-----------------------------*/
+#smooth{
+    background-color: rgba(63, 63, 255, 0.293);
+    color: blue;
+    border: none;  
+}
+#smooth1{
+    background-color: rgb(255, 0, 0, 0.293);
+    color: red;
+    border: none;
+}
+#smooth2{
+    background-color: rgb(3, 170, 0, 0.293);
+    color: green;
+    border: none; 
+}
+#smooth3{
+    background-color: rgb(254, 216, 0, 0.293);
+    color: gold;
+    border: none;
+}
+/*-----------------------------------------------------*/
+/*-------------------------GHOST----------------------------*/
+#ghost{
+    background-color: white;
+    color: blue;
+    border-color: blue; 
+}
+#ghost1{
+    background-color: white;
+    color: red;
+    border-color: red; 
+}
+#ghost2{
+    background-color: white;
+    color: green;
+    border-color: green;
+}
+#ghost3{
+    background-color: white;
+    color: gold;
+    border-color: gold;  
+}
+/*-----------------------------------------------------*/
+/*-------------------------RAISED----------------------------*/
+#raised{
+    background-color: rgb(255, 255, 255);
+    color: royalblue;
+    border-color: rgba(0, 0, 0, 0.075);
+}
+#raised1{
+    background-color: rgb(255, 255, 255);
+    color: red;
+    border-color: rgba(0, 0, 0, 0.075);
+}
+#raised2{
+    background-color: rgb(255, 255, 255);
+    color: green;
+    border-color: rgba(0, 0, 0, 0.075);
+}
+#raised3{
+    background-color: rgb(255, 255, 255);
+    color: gold;
+    border-color: rgba(0, 0, 0, 0.075);
+
+}
+/*-----------------------------------------------------*/
+/*----------------------LAST THING-------------------------------*/
+#previous{
+    color: white;
+    font-weight: bolder;
+    border: none;
+    background-color: royalblue;
+}
+#warning{
+    color: white;
+    font-weight: bolder;
+    border: none;
+    background-color: red;
+}
+#positive{
+    color: white;
+    background-color: green;
+    border: none;
+    font-weight: bolder;
+}
+#dodong{
+    color: white;
+    background-color: gold;
+    border: none;
+    font-weight: bolder;
+}
+/*-----------------------------------------------------*/
